@@ -12,7 +12,7 @@ let notAssigned;
 console.log("studentName:", typeof studentName);
 console.log("studentAge:", typeof studentAge);
 console.log("isStudent:", typeof isStudent);                      
-console.log("emptyValue:", typeof emptyValue);       
+console.log("emptyValue:", typeof emptyValue);              
 console.log("notAssigned:", typeof notAssigned);
 
 // 8. Convert a string into uppercase and lowercase.
