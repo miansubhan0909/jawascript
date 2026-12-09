@@ -69,3 +69,4 @@ console.log("Has JavaScript:", practiceText.includes("JavaScript"));
 console.log("Replace:", practiceText.replace("Learning", "Practicing"));
 // split() sentence ke har word ko alag array element bana deta hai.
 console.log("Words array:", practiceText.split(" "));
+ 
