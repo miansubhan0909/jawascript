@@ -15,7 +15,7 @@ console.log("Price:", price);
 // --------------------------------------------------
 // 2. Arithmetic operators
 // --------------------------------------------------
-
+      
 const firstNumber = 10;
 const secondNumber = 5;
 
