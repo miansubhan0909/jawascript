@@ -10,7 +10,7 @@ let age = 20;
 let price = 150.50;
 
 console.log("Age:", age);
-console.log("Price:", price);
+console.log("Price:", price);  
 
 // --------------------------------------------------
 // 2. Arithmetic operators
