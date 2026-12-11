@@ -31,7 +31,7 @@ let count = 5;
 count++;
 console.log("Increment ke baad:", count);
 
-// Decrement se value mein se 1 minus hota hai.
+// Decrement se value mein se 1 minus hota hai.  
 let remaining = 5;
 remaining--;
 console.log("Decrement ke baad:", remaining);
