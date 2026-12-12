@@ -7,7 +7,7 @@ const courseName = "JavaScript";
 let completedDays = 5;  
 completedDays = completedDays + 1;
 console.log("Course:", courseName, "| Completed days:", completedDays);
-                        
+                             
 // JavaScript ke basic data types ki kuch misaalein.
 const learnerName = "Subhan"; // String
 const learnerAge = 20; // Number
