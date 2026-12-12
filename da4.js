@@ -10,17 +10,17 @@ let age = 20;
 let price = 150.50;
 
 console.log("Age:", age);
-console.log("Price:", price);
+console.log("Price:", price);  
 
 // --------------------------------------------------
 // 2. Arithmetic operators
 // --------------------------------------------------
-
+      
 const firstNumber = 10;
 const secondNumber = 5;
 
 console.log("Addition:", firstNumber + secondNumber);
-console.log("Subtraction:", firstNumber - secondNumber);
+console.log("Subtraction:", firstNumber - secondNumber);   
 console.log("Multiplication:", firstNumber * secondNumber);
 console.log("Division:", firstNumber / secondNumber);
 console.log("Modulus (remainder):", firstNumber % 3);
@@ -31,7 +31,7 @@ let count = 5;
 count++;
 console.log("Increment ke baad:", count);
 
-// Decrement se value mein se 1 minus hota hai.
+// Decrement se value mein se 1 minus hota hai.  
 let remaining = 5;
 remaining--;
 console.log("Decrement ke baad:", remaining);
