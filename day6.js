@@ -5,7 +5,7 @@
 // const ki value dobara assign nahi hoti, jabke let ko update kar sakte hain.
 const courseName = "JavaScript";
 let completedDays = 5;  
-completedDays = completedDays + 1;
+completedDays = completedDays + 1;   
 console.log("Course:", courseName, "| Completed days:", completedDays);
                                     
 // JavaScript ke basic data types ki kuch misaalein.
