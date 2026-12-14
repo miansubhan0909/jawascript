@@ -1,7 +1,7 @@
 // Day 6: JavaScript basics, loops, input/output aur OOP
 // Is file ko chalane ke liye terminal mein likhein:
 // node day6.js
-                         
+                             
 // const ki value dobara assign nahi hoti, jabke let ko update kar sakte hain.
 const courseName = "JavaScript";  
 let completedDays = 5;       
